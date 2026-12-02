@@ -26,7 +26,7 @@ These tenant identifiers describe the lab environment, not the fictional Northwo
 
 | Path | Purpose |
 |---|---|
-| `docs/` | Runbook, handover, design decisions, reflection, sample invoice |
+| `docs/` | Runbook, handover, implementation tracker, reflection, sample invoice |
 | `diagrams/` | Editable draw.io architecture and identity-flow sources |
 | `screenshots/` | Sanitized implementation evidence by workload |
 | `scripts/` | Intentionally empty; manual admin-center/Graph Explorer alternatives documented |
@@ -53,10 +53,15 @@ This repository currently contains **design and documentation artifacts**. Confi
 - Global Administrator PIM activation requires MFA and justification and is time-limited.
 - Editable diagrams and exported PNGs are committed; screenshots are redacted and organized.
 
+## Implementation tracking
+
+Use the [implementation and validation matrix](docs/implementation-validation-matrix.md) to record progress and test evidence. Copy the [workload notes template](docs/implementation-notes-template.md) for each service area. Status must reflect actual configuration and validation—not the design intent.
+
 ## Diagrams
 
 - [Tenant architecture](diagrams/tenant-architecture.drawio)
 - [Identity and privileged activation flow](diagrams/identity-access-flow.drawio)
+- [Diagram export instructions](diagrams/README.md) (PNG exports are pending)
 
 Open the `.drawio` files in [diagrams.net](https://app.diagrams.net/). Export PNG copies after reviewing the layout and place them beside the source files.
 
